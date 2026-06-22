@@ -1,5 +1,4 @@
 # Sahel_Inflation_Volatility_VAR_GARCH_Analysis
-# Inflation_Dynamics_VAR_GARCH_Sahel
 
 ## Modélisation de la dynamique de l'inflation et de sa volatilité : une approche hybride VAR-GARCH appliquée aux économies du Sahel
 
